@@ -1,0 +1,12 @@
+.orca-inline[data-type="r"]>i.ti-arrow-up-right {
+  display: none;
+}
+
+.orca-inline-r-content {
+  text-decoration-style: dotted;
+}
+
+.orca-inline-r-alias-icon {
+  font-size: 0.85em;
+  margin-right: var(--orca-spacing-xs);
+}
