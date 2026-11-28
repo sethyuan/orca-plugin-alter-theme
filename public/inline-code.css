@@ -1,4 +1,4 @@
 .orca-inline.c[data-type="t"] {
   border-bottom: 0;
-  padding: 4px var(--orca-spacing-xs);
+  padding: 4px var(--orca-spacing-xs) 2px;
 }
